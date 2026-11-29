@@ -92,9 +92,6 @@ Sistemi embedded, backend/server, Android e web. **Lingue:** tedesco, inglese.
   <a href="https://bsky.app/profile/arn-c0de.bsky.social">
     <img src="https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" />
   </a>
-  <a href="https://www.reddit.com/user/arn_c0de/">
-    <img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" />
-  </a>
   <a href="https://www.youtube.com/@arn-c0de">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
