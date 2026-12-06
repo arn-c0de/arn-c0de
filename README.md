@@ -26,6 +26,7 @@ Embedded systems, backend/server integration, Android and web apps. **Languages:
 - **ARIS** — Self-hosted voice agent with multiple models and extensible tools, designed for edge hardware.
 - **DeepVision-Web** — Private on-device PCB visual traceability pilot; camera frames stay on the device.
 - **[QuestLink Linux](https://github.com/arn-c0de/QLink-preview)** — Phase 1 of an independent VR simulation world in Rust, without Meta application software. Multiplayer sessions will connect PC and VR users in the same world; complete simulation is a future goal. Early tester access is available on request.
+  - **Contribute assets** — 3D artists and sound designers work in private repositories of the [QLink Engine](https://github.com/QLink-Engine) organisation, one per area (weapons, vehicles, buildings, clothes, tools, nature, characters, sounds, textures). Pick your areas and request access by mail: [arn-c0de.de/qlink/#contribute](https://arn-c0de.de/qlink/#contribute).
 
 ## Tech Stack
 

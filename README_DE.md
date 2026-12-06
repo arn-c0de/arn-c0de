@@ -26,6 +26,7 @@ Embedded Systems, Backend/Server, Android und Web. **Sprachen:** Deutsch, Englis
 - **ARIS** — Selbst gehosteter Sprachagent mit mehreren Modellen und erweiterbaren Tools für Edge-Hardware.
 - **DeepVision-Web** — Privater PCB-Pilot zur visuellen Rückverfolgung auf dem Gerät; Kamerabilder bleiben lokal.
 - **[QuestLink Linux](https://github.com/arn-c0de/QLink-preview)** — Phase 1 zum Aufbau einer eigenen VR-Simulationswelt in Rust, ohne Meta-Anwendungssoftware. Multiplayer-Sessions sollen PC- und VR-Nutzer in derselben Welt verbinden; eine vollständige Simulation ist ein Ziel für später. Erste Testzugänge sind auf Anfrage verfügbar.
+  - **Assets beisteuern** — 3D-Künstler und Sound-Designer arbeiten in privaten Repositories der Organisation [QLink Engine](https://github.com/QLink-Engine), eines pro Bereich (Waffen, Fahrzeuge, Gebäude, Kleidung, Werkzeuge, Natur, Figuren, Sounds, Texturen). Bereiche wählen und Zugang per Mail anfragen: [arn-c0de.de/de/qlink/#contribute](https://arn-c0de.de/de/qlink/#contribute).
 
 ## Tech-Stack
 
