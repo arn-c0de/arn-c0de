@@ -25,7 +25,7 @@ Systèmes embarqués, backend/serveurs, Android et web. **Langues :** allemand, 
 - **FLUID** — OS d’interface générative piloté par agents, testé en local, dans le cloud et en mode hybride.
 - **ARIS** — Agent vocal auto-hébergé, multimodèle et extensible, conçu pour le matériel edge.
 - **DeepVision-Web** — Pilote privé de traçabilité visuelle des PCB sur appareil ; les images de caméra restent locales.
-- **[QuestLink Linux](https://github.com/arn-c0de/QLink-preview)** — Phase 1 de la création d’un univers de simulation VR indépendant en Rust, sans logiciel applicatif Meta. Des sessions multijoueurs réuniront les utilisateurs PC et VR dans le même univers ; une simulation complète est un objectif futur. Un premier accès testeur est disponible sur demande.
+- **[QuestLink Linux](https://github.com/arn-c0de/QLink-preview)** — Phase 1 de la création d’un univers de simulation VR indépendant en Rust, sans logiciel applicatif Meta. Des sessions multijoueurs réuniront les utilisateurs PC et VR dans le même univers ; une simulation complète est un objectif futur. Un premier accès testeur est disponible sur demande. [IndieDB](https://www.indiedb.com/engines/qlink-engine)
   - **Contribuer des assets** — Les artistes 3D et sound designers travaillent dans des dépôts privés de l’organisation [QLink Engine](https://github.com/QLink-Engine), un par domaine (armes, véhicules, bâtiments, vêtements, outils, nature, personnages, sons, textures). Choisissez vos domaines et demandez l’accès par e-mail : [arn-c0de.de/qlink/#contribute](https://arn-c0de.de/qlink/#contribute).
 
 ## Stack technique
@@ -95,6 +95,9 @@ Systèmes embarqués, backend/serveurs, Android et web. **Langues :** allemand, 
   </a>
   <a href="https://www.youtube.com/@arn-c0de">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+  <a href="https://www.indiedb.com/members/arn-c0de">
+    <img src="https://img.shields.io/badge/IndieDB-4B7F1F?style=for-the-badge" alt="IndieDB" />
   </a>
 </p>
 

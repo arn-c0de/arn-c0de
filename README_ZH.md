@@ -25,7 +25,7 @@
 - **FLUID** — 智能体驱动的生成式 UI 系统，测试本地、云端及混合部署。
 - **ARIS** — 可自托管的多模型语音智能体，工具可扩展，面向边缘设备。
 - **DeepVision-Web** — 私有的设备端 PCB 视觉追溯试点；相机画面保留在设备上。
-- **[QuestLink Linux](https://github.com/arn-c0de/QLink-preview)** — 第一阶段：用 Rust 构建一个独立的 VR 模拟世界，不使用 Meta 应用软件。多人会话将让 PC 与 VR 用户置身同一世界；完整模拟是未来目标。首批测试资格可按需申请。
+- **[QuestLink Linux](https://github.com/arn-c0de/QLink-preview)** — 第一阶段：用 Rust 构建一个独立的 VR 模拟世界，不使用 Meta 应用软件。多人会话将让 PC 与 VR 用户置身同一世界；完整模拟是未来目标。首批测试资格可按需申请。 [IndieDB](https://www.indiedb.com/engines/qlink-engine)
   - **贡献素材** — 3D 美术和音效设计师在 [QLink Engine](https://github.com/QLink-Engine) 组织的私有仓库中工作，每个领域一个仓库（武器、载具、建筑、服装、工具、自然、角色、音效、纹理）。选择领域并通过邮件申请访问：[arn-c0de.de/qlink/#contribute](https://arn-c0de.de/qlink/#contribute)。
 
 ## 技术栈
@@ -95,6 +95,9 @@
   </a>
   <a href="https://www.youtube.com/@arn-c0de">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+  <a href="https://www.indiedb.com/members/arn-c0de">
+    <img src="https://img.shields.io/badge/IndieDB-4B7F1F?style=for-the-badge" alt="IndieDB" />
   </a>
 </p>
 
