@@ -37,10 +37,6 @@ Systèmes embarqués, backend/serveurs, Android et web. **Langues :** allemand, 
 ## Statistiques GitHub
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/arn-c0de/arn-c0de@output/profile-3d-contrib/profile-night-rainbow.svg" alt="Calendrier 3D" />
-</p>
-
-<p align="center">
   <a href="https://awesome-github-stats.azurewebsites.net/index.html??cardType=level-alternate&theme=github-dark&fontFamily=&preferLogin=false">
     <img alt="Statistiques GitHub de arn-c0de" src="https://awesome-github-stats.azurewebsites.net/user-stats/arn-c0de?cardType=level-alternate&theme=github-dark&fontFamily=&preferLogin=false" />
   </a>
